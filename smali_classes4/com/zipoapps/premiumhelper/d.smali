@@ -2954,28 +2954,12 @@
 .end method
 
 .method public final x()Z
-    .locals 3
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/zipoapps/premiumhelper/d;->a:Landroid/content/SharedPreferences;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    const-string v1, "has_active_purchase"
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
     return v0
 .end method
 
