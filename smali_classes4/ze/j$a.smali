@@ -1,0 +1,101 @@
+.class public Lze/j$a;
+.super Ljava/lang/Object;
+.source "HawkFacade.java"
+
+# interfaces
+.implements Lze/j;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lze/j;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method private a()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 2
+    .line 3
+    const-string v1, "Hawk is not built. Please call build() and wait the initialisation finishes."
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw v0
+.end method
+
+
+# virtual methods
+.method public b(Ljava/lang/String;Ljava/lang/Object;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/String;",
+            "TT;)Z"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Lze/j$a;->a()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p1, 0x0
+
+    .line 5
+    return p1
+.end method
+
+.method public c(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/String;",
+            "TT;)TT;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Lze/j$a;->a()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p1, 0x0
+
+    .line 5
+    return-object p1
+.end method

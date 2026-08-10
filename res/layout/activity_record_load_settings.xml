@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/loadParentView" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_padding_size_large" android:layout_marginBottom="@dimen/margin_padding_size_medium" android:paddingHorizontal="@dimen/margin_padding_size_large">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/backButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_back" />
+            <TextView android:textSize="20.0sp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/load_settings" fontPath="fonts/jakarta_bold.ttf" />
+        </FrameLayout>
+        <View android:background="#fff" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="@dimen/margin_padding_size_small" android:layout_marginBottom="@dimen/margin_padding_size_small" android:alpha="0.1" android:layout_marginHorizontal="@dimen/margin_padding_size_large" />
+        <Button android:id="@id/loadSettingsImport" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/import_settings" android:layout_marginHorizontal="@dimen/margin_padding_size_large" style="@style/SettingsButton" />
+        <View android:background="#fff" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="@dimen/margin_padding_size_small" android:layout_marginBottom="@dimen/margin_padding_size_small" android:alpha="0.1" android:layout_marginHorizontal="@dimen/margin_padding_size_large" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/margin_padding_size_large">
+            <LinearLayout android:background="@drawable/search_background" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <EditText android:textSize="12.0sp" android:id="@id/searchField" android:background="@null" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="Search..." android:maxLines="1" android:layout_weight="1.0" android:inputType="textFilter|textNoSuggestions" />
+                <ImageView android:layout_gravity="center" android:id="@id/resetSearchQueryButton" android:paddingRight="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_close" />
+            </LinearLayout>
+            <ImageView android:layout_gravity="center" android:id="@id/sortingByButton" android:paddingLeft="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sorting" />
+            <ImageView android:layout_gravity="center" android:id="@id/sortingOrderButton" android:paddingLeft="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sorting_order" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/loadSettingsList" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:paddingHorizontal="@dimen/margin_padding_size_large" />
+        <com.zipoapps.ads.banner.PhShimmerBannerAdView android:layout_gravity="bottom" android:id="@id/banner_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:banner_size="adaptive_anchored" app:layout_constraintBottom_toBottomOf="parent" app:shimmer_base_color="#ffffff" app:shimmer_highlight_color="#b3b3b3" />
+    </LinearLayout>
+</ScrollView>

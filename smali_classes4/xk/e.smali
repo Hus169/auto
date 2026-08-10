@@ -1,0 +1,98 @@
+.class public final Lxk/e;
+.super Lnk/c;
+.source "FlowableEmpty.java"
+
+# interfaces
+.implements Lvk/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lnk/c<",
+        "Ljava/lang/Object;",
+        ">;",
+        "Lvk/g<",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final c:Lnk/c;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lnk/c<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lxk/e;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lxk/e;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lxk/e;->c:Lnk/c;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lnk/c;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public call()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public y(Lvq/b;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lvq/b<",
+            "-",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {p1}, Ldl/d;->complete(Lvq/b;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

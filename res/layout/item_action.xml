@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/itemActionContainer" android:background="?android:selectableItemBackground" android:padding="@dimen/margin_padding_size_small" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_padding_size_small"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/itemActionImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_delete" />
+    <TextView android:textStyle="bold" android:textColor="#fff" android:ellipsize="end" android:id="@id/itemActionText" android:paddingLeft="@dimen/margin_padding_size_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/TextStyleBold" />
+</LinearLayout>

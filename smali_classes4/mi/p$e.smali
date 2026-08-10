@@ -1,0 +1,155 @@
+.class public final Lmi/p$e;
+.super Ljava/lang/Object;
+.source "HappyMoment.kt"
+
+# interfaces
+.implements Lpi/u$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lmi/p;->G(Landroidx/appcompat/app/AppCompatActivity;ILbm/a;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001d\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\u001f\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0005\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008\u0007\u0010\u0008\u00a8\u0006\t"
+    }
+    d2 = {
+        "mi/p$e",
+        "Lpi/u$b;",
+        "Lpi/u$d;",
+        "reviewUiShown",
+        "",
+        "negativeIntent",
+        "Lml/l0;",
+        "a",
+        "(Lpi/u$d;Z)V",
+        "premium-helper-5.2.1_regularRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lmi/p;
+
+.field final synthetic b:Landroidx/appcompat/app/AppCompatActivity;
+
+.field final synthetic c:Lbm/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lbm/a<",
+            "Lml/l0;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method constructor <init>(Lmi/p;Landroidx/appcompat/app/AppCompatActivity;Lbm/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lmi/p;",
+            "Landroidx/appcompat/app/AppCompatActivity;",
+            "Lbm/a<",
+            "Lml/l0;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lmi/p$e;->a:Lmi/p;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lmi/p$e;->b:Landroidx/appcompat/app/AppCompatActivity;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lmi/p$e;->c:Lbm/a;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lpi/u$d;Z)V
+    .locals 1
+
+    .line 1
+    const-string p2, "reviewUiShown"
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/s;->j(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object p2, Lpi/u$d;->NONE:Lpi/u$d;
+
+    .line 7
+    .line 8
+    if-ne p1, p2, :cond_0
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lmi/p$e;->a:Lmi/p;
+
+    .line 11
+    .line 12
+    iget-object p2, p0, Lmi/p$e;->b:Landroidx/appcompat/app/AppCompatActivity;
+
+    .line 13
+    .line 14
+    iget-object v0, p0, Lmi/p$e;->c:Lbm/a;
+
+    .line 15
+    .line 16
+    invoke-static {p1, p2, v0}, Lmi/p;->p(Lmi/p;Landroid/app/Activity;Lbm/a;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :cond_0
+    iget-object p1, p0, Lmi/p$e;->c:Lbm/a;
+
+    .line 21
+    .line 22
+    if-eqz p1, :cond_1
+
+    .line 23
+    .line 24
+    invoke-interface {p1}, Lbm/a;->invoke()Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_1
+    return-void
+.end method

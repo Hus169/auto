@@ -1,0 +1,27 @@
+.class public Lw9/b;
+.super Ls9/c;
+.source "FileResource.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ls9/c<",
+        "Ljava/io/File;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Ljava/io/File;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Ls9/c;-><init>(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

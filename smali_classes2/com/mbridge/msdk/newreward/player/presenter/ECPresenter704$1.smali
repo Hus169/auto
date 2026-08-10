@@ -1,0 +1,238 @@
+.class Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704$1;
+.super Ljava/lang/Object;
+.source "ECPresenter704.java"
+
+# interfaces
+.implements Lcom/mbridge/msdk/newreward/a/b/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704;->addMoreOfferView(Landroid/view/ViewGroup;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704;
+
+
+# direct methods
+.method constructor <init>(Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704$1;->this$0:Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public reqFailed(Lcom/mbridge/msdk/foundation/c/b;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public reqSuccessful(Ljava/lang/Object;)V
+    .locals 11
+
+    .line 1
+    :try_start_0
+    instance-of v0, p1, Landroid/view/View;
+
+    .line 2
+    .line 3
+    const/high16 v1, 0x42c80000    # 100.0f
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    move-object v0, p1
+
+    .line 8
+    check-cast v0, Landroid/view/View;
+
+    .line 9
+    .line 10
+    const/4 v2, 0x0
+
+    .line 11
+    invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
+
+    .line 12
+    .line 13
+    .line 14
+    new-instance v3, Lcom/mbridge/msdk/video/dynview/h/b;
+
+    .line 15
+    .line 16
+    invoke-direct {v3}, Lcom/mbridge/msdk/video/dynview/h/b;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    move-object v4, p1
+
+    .line 20
+    check-cast v4, Landroid/view/View;
+
+    .line 21
+    .line 22
+    invoke-static {}, Lcom/mbridge/msdk/foundation/controller/c;->m()Lcom/mbridge/msdk/foundation/controller/c;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    invoke-virtual {p1}, Lcom/mbridge/msdk/foundation/controller/a;->c()Landroid/content/Context;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    invoke-static {p1}, Lcom/mbridge/msdk/foundation/tools/ak;->f(Landroid/content/Context;)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v6
+
+    .line 34
+    invoke-static {}, Lcom/mbridge/msdk/foundation/controller/c;->m()Lcom/mbridge/msdk/foundation/controller/c;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object p1
+
+    .line 38
+    invoke-virtual {p1}, Lcom/mbridge/msdk/foundation/controller/a;->c()Landroid/content/Context;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    invoke-static {p1, v1}, Lcom/mbridge/msdk/foundation/tools/ak;->a(Landroid/content/Context;F)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v8
+
+    .line 46
+    const-wide/16 v9, 0x1f4
+
+    .line 47
+    .line 48
+    const/4 v5, 0x0
+
+    .line 49
+    const/4 v7, 0x0
+
+    .line 50
+    invoke-virtual/range {v3 .. v10}, Lcom/mbridge/msdk/video/dynview/h/b;->a(Landroid/view/View;IIIIJ)V
+
+    .line 51
+    .line 52
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :catch_0
+    move-exception v0
+
+    .line 55
+    move-object p1, v0
+
+    .line 56
+    goto :goto_1
+
+    .line 57
+    :cond_0
+    :goto_0
+    iget-object p1, p0, Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704$1;->this$0:Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704;
+
+    .line 58
+    .line 59
+    iget-object p1, p1, Lcom/mbridge/msdk/newreward/player/presenter/ECPresenter704;->iCusECTemplateView:Lcom/mbridge/msdk/newreward/player/iview/ICusECTemplateView;
+
+    .line 60
+    .line 61
+    if-eqz p1, :cond_1
+
+    .line 62
+    .line 63
+    invoke-static {}, Lcom/mbridge/msdk/foundation/controller/c;->m()Lcom/mbridge/msdk/foundation/controller/c;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v0
+
+    .line 67
+    invoke-virtual {v0}, Lcom/mbridge/msdk/foundation/controller/a;->c()Landroid/content/Context;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v0
+
+    .line 71
+    invoke-static {v0, v1}, Lcom/mbridge/msdk/foundation/tools/ak;->a(Landroid/content/Context;F)I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v0
+
+    .line 75
+    invoke-interface {p1, v0}, Lcom/mbridge/msdk/newreward/player/iview/ICusECTemplateView;->reSetEndCardWidthAndHeight(I)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 76
+    .line 77
+    .line 78
+    return-void
+
+    .line 79
+    :goto_1
+    sget-boolean v0, Lcom/mbridge/msdk/MBridgeConstans;->DEBUG:Z
+
+    .line 80
+    .line 81
+    if-eqz v0, :cond_1
+
+    .line 82
+    .line 83
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 84
+    .line 85
+    .line 86
+    :cond_1
+    return-void
+.end method

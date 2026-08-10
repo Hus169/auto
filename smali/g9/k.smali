@@ -1,0 +1,277 @@
+.class public final Lg9/k;
+.super Ljava/lang/Object;
+.source "fileSystems.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0010\u000e\n\u0002\u0008\u0004\u001a%\u0010\u0006\u001a\u00020\u0005*\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u00012\u0008\u0008\u0002\u0010\u0004\u001a\u00020\u0003H\u0000\u00a2\u0006\u0004\u0008\u0006\u0010\u0007\u001a\u001b\u0010\t\u001a\u00020\u0005*\u00020\u00002\u0006\u0010\u0008\u001a\u00020\u0001H\u0000\u00a2\u0006\u0004\u0008\t\u0010\n\"\u0018\u0010\u000e\u001a\u00020\u000b*\u00020\u00018@X\u0080\u0004\u00a2\u0006\u0006\u001a\u0004\u0008\u000c\u0010\r\u00a8\u0006\u000f"
+    }
+    d2 = {
+        "Lokio/l;",
+        "Lokio/d0;",
+        "file",
+        "",
+        "mustCreate",
+        "Lml/l0;",
+        "a",
+        "(Lokio/l;Lokio/d0;Z)V",
+        "directory",
+        "c",
+        "(Lokio/l;Lokio/d0;)V",
+        "",
+        "d",
+        "(Lokio/d0;)Ljava/lang/String;",
+        "extension",
+        "coil-core_release"
+    }
+    k = 0x2
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public static final a(Lokio/l;Lokio/d0;Z)V
+    .locals 0
+
+    .line 1
+    if-eqz p2, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p2, 0x1
+
+    .line 4
+    invoke-virtual {p0, p1, p2}, Lokio/l;->F(Lokio/d0;Z)Lokio/k0;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p0
+
+    .line 8
+    invoke-static {p0}, Lg9/g0;->h(Ljava/io/Closeable;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+
+    .line 12
+    :cond_0
+    invoke-virtual {p0, p1}, Lokio/l;->q(Lokio/d0;)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result p2
+
+    .line 16
+    if-nez p2, :cond_1
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, p1}, Lokio/l;->E(Lokio/d0;)Lokio/k0;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    invoke-static {p0}, Lg9/g0;->h(Ljava/io/Closeable;)V
+
+    .line 23
+    .line 24
+    .line 25
+    :cond_1
+    return-void
+.end method
+
+.method public static synthetic b(Lokio/l;Lokio/d0;ZILjava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    and-int/lit8 p3, p3, 0x2
+
+    .line 2
+    .line 3
+    if-eqz p3, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p2, 0x0
+
+    .line 6
+    :cond_0
+    invoke-static {p0, p1, p2}, Lg9/k;->a(Lokio/l;Lokio/d0;Z)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public static final c(Lokio/l;Lokio/d0;)V
+    .locals 3
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/l;->u(Lokio/d0;)Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
+
+    .line 5
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    const/4 v0, 0x0
+
+    .line 10
+    :cond_0
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    if-eqz v1, :cond_2
+
+    .line 15
+    .line 16
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    check-cast v1, Lokio/d0;
+
+    .line 21
+    .line 22
+    :try_start_1
+    invoke-virtual {p0, v1}, Lokio/l;->x(Lokio/d0;)Lokio/k;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v2
+
+    .line 26
+    invoke-virtual {v2}, Lokio/k;->f()Z
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v2
+
+    .line 30
+    if-eqz v2, :cond_1
+
+    .line 31
+    .line 32
+    invoke-static {p0, v1}, Lg9/k;->c(Lokio/l;Lokio/d0;)V
+
+    .line 33
+    .line 34
+    .line 35
+    goto :goto_1
+
+    .line 36
+    :catch_0
+    move-exception v1
+
+    .line 37
+    goto :goto_2
+
+    .line 38
+    :cond_1
+    :goto_1
+    invoke-virtual {p0, v1}, Lokio/l;->m(Lokio/d0;)V
+    :try_end_1
+    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
+
+    .line 39
+    .line 40
+    .line 41
+    goto :goto_0
+
+    .line 42
+    :goto_2
+    if-nez v0, :cond_0
+
+    .line 43
+    .line 44
+    move-object v0, v1
+
+    .line 45
+    goto :goto_0
+
+    .line 46
+    :cond_2
+    if-nez v0, :cond_3
+
+    .line 47
+    .line 48
+    return-void
+
+    .line 49
+    :cond_3
+    throw v0
+
+    .line 50
+    :catch_1
+    return-void
+.end method
+
+.method public static final d(Lokio/d0;)Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Lokio/d0;->f()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    const/16 v0, 0x2e
+
+    .line 6
+    .line 7
+    const-string v1, ""
+
+    .line 8
+    .line 9
+    invoke-static {p0, v0, v1}, Lkotlin/text/t;->k1(Ljava/lang/String;CLjava/lang/String;)Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+.end method

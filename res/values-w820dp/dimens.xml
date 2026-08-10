@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_margin">8.0dp</dimen>
+    <dimen name="checkbox_dimens">32.0dp</dimen>
+    <dimen name="checkbox_margin">16.0dp</dimen>
+    <dimen name="toolbar_image_margin">32.0dp</dimen>
+</resources>

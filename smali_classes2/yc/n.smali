@@ -1,0 +1,13 @@
+.class public interface abstract Lyc/n;
+.super Ljava/lang/Object;
+.source "FirebaseRemoteConfigValue.java"
+
+
+# virtual methods
+.method public abstract a()Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end method
+
+.method public abstract h()I
+.end method

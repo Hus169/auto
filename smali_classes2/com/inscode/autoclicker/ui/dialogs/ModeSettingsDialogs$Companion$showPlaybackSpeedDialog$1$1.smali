@@ -1,0 +1,202 @@
+.class public final Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;
+.super Ljava/lang/Object;
+.source "ModeSettingsDialogs.kt"
+
+# interfaces
+.implements Landroid/widget/SeekBar$OnSeekBarChangeListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion;->showPlaybackSpeedDialog(Landroid/content/Context;DZLbm/l;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000#\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0006*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J)\u0010\t\u001a\u00020\u00082\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u00022\u0006\u0010\u0005\u001a\u00020\u00042\u0006\u0010\u0007\u001a\u00020\u0006H\u0016\u00a2\u0006\u0004\u0008\t\u0010\nJ\u0019\u0010\u000b\u001a\u00020\u00082\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0016\u00a2\u0006\u0004\u0008\u000b\u0010\u000cJ\u0019\u0010\r\u001a\u00020\u00082\u0008\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0016\u00a2\u0006\u0004\u0008\r\u0010\u000c\u00a8\u0006\u000e"
+    }
+    d2 = {
+        "com/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1",
+        "Landroid/widget/SeekBar$OnSeekBarChangeListener;",
+        "Landroid/widget/SeekBar;",
+        "seekBar",
+        "",
+        "progress",
+        "",
+        "fromUser",
+        "Lml/l0;",
+        "onProgressChanged",
+        "(Landroid/widget/SeekBar;IZ)V",
+        "onStartTrackingTouch",
+        "(Landroid/widget/SeekBar;)V",
+        "onStopTrackingTouch",
+        "clickmate-auto-v7.1.4_release"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic $binding:Lie/w;
+
+.field final synthetic $min:F
+
+.field final synthetic $step:F
+
+.field final synthetic $value:Lkotlin/jvm/internal/j0;
+
+
+# direct methods
+.method constructor <init>(Lkotlin/jvm/internal/j0;FFLie/w;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$value:Lkotlin/jvm/internal/j0;
+
+    .line 2
+    .line 3
+    iput p2, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$min:F
+
+    .line 4
+    .line 5
+    iput p3, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$step:F
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$binding:Lie/w;
+
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public onProgressChanged(Landroid/widget/SeekBar;IZ)V
+    .locals 2
+
+    .line 1
+    iget-object p1, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$value:Lkotlin/jvm/internal/j0;
+
+    .line 2
+    .line 3
+    sget-object p3, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs;->Companion:Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion;
+
+    .line 4
+    .line 5
+    iget v0, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$min:F
+
+    .line 6
+    .line 7
+    int-to-float p2, p2
+
+    .line 8
+    iget v1, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$step:F
+
+    .line 9
+    .line 10
+    mul-float/2addr p2, v1
+
+    .line 11
+    add-float/2addr v0, p2
+
+    .line 12
+    const/4 p2, 0x2
+
+    .line 13
+    invoke-virtual {p3, v0, p2}, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion;->round(FI)D
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-wide p2
+
+    .line 17
+    iput-wide p2, p1, Lkotlin/jvm/internal/j0;->b:D
+
+    .line 18
+    .line 19
+    iget-object p1, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$binding:Lie/w;
+
+    .line 20
+    .line 21
+    iget-object p1, p1, Lie/w;->d:Landroid/widget/TextView;
+
+    .line 22
+    .line 23
+    iget-object p2, p0, Lcom/inscode/autoclicker/ui/dialogs/ModeSettingsDialogs$Companion$showPlaybackSpeedDialog$1$1;->$value:Lkotlin/jvm/internal/j0;
+
+    .line 24
+    .line 25
+    iget-wide p2, p2, Lkotlin/jvm/internal/j0;->b:D
+
+    .line 26
+    .line 27
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v0, p2, p3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    .line 33
+    .line 34
+    .line 35
+    const-string p2, "x"
+
+    .line 36
+    .line 37
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p2
+
+    .line 44
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+.end method
+
+.method public onStartTrackingTouch(Landroid/widget/SeekBar;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onStopTrackingTouch(Landroid/widget/SeekBar;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

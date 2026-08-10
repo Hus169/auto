@@ -1,0 +1,163 @@
+.class public final Lcom/mbridge/msdk/nativex/R$drawable;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/mbridge/msdk/nativex/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "drawable"
+.end annotation
+
+
+# static fields
+.field public static mbridge_cm_alertview_bg:I = 0x7f08016c
+
+.field public static mbridge_cm_alertview_cancel_bg:I = 0x7f08016d
+
+.field public static mbridge_cm_alertview_cancel_bg_nor:I = 0x7f08016e
+
+.field public static mbridge_cm_alertview_cancel_bg_pressed:I = 0x7f08016f
+
+.field public static mbridge_cm_alertview_confirm_bg:I = 0x7f080170
+
+.field public static mbridge_cm_alertview_confirm_bg_nor:I = 0x7f080171
+
+.field public static mbridge_cm_alertview_confirm_bg_pressed:I = 0x7f080172
+
+.field public static mbridge_cm_backward:I = 0x7f080173
+
+.field public static mbridge_cm_backward_disabled:I = 0x7f080174
+
+.field public static mbridge_cm_backward_nor:I = 0x7f080175
+
+.field public static mbridge_cm_backward_selected:I = 0x7f080176
+
+.field public static mbridge_cm_browser:I = 0x7f080177
+
+.field public static mbridge_cm_btn_shake:I = 0x7f080178
+
+.field public static mbridge_cm_circle_50black:I = 0x7f080179
+
+.field public static mbridge_cm_end_animation:I = 0x7f08017a
+
+.field public static mbridge_cm_exits:I = 0x7f08017b
+
+.field public static mbridge_cm_exits_nor:I = 0x7f08017c
+
+.field public static mbridge_cm_exits_selected:I = 0x7f08017d
+
+.field public static mbridge_cm_feedback_btn_bg:I = 0x7f08017e
+
+.field public static mbridge_cm_feedback_choice_btn_bg:I = 0x7f08017f
+
+.field public static mbridge_cm_feedback_choice_btn_bg_nor:I = 0x7f080180
+
+.field public static mbridge_cm_feedback_choice_btn_bg_pressed:I = 0x7f080181
+
+.field public static mbridge_cm_feedback_dialog_view_bg:I = 0x7f080182
+
+.field public static mbridge_cm_feedback_dialog_view_btn_bg:I = 0x7f080183
+
+.field public static mbridge_cm_forward:I = 0x7f080184
+
+.field public static mbridge_cm_forward_disabled:I = 0x7f080185
+
+.field public static mbridge_cm_forward_nor:I = 0x7f080186
+
+.field public static mbridge_cm_forward_selected:I = 0x7f080187
+
+.field public static mbridge_cm_head:I = 0x7f080188
+
+.field public static mbridge_cm_highlight:I = 0x7f080189
+
+.field public static mbridge_cm_progress:I = 0x7f08018a
+
+.field public static mbridge_cm_progress_drawable:I = 0x7f08018b
+
+.field public static mbridge_cm_progress_icon:I = 0x7f08018c
+
+.field public static mbridge_cm_refresh:I = 0x7f08018d
+
+.field public static mbridge_cm_refresh_nor:I = 0x7f08018e
+
+.field public static mbridge_cm_refresh_selected:I = 0x7f08018f
+
+.field public static mbridge_cm_tail:I = 0x7f080190
+
+.field public static mbridge_demo_star_nor:I = 0x7f080191
+
+.field public static mbridge_demo_star_sel:I = 0x7f080192
+
+.field public static mbridge_download_message_dialog_star_sel:I = 0x7f080193
+
+.field public static mbridge_download_message_dilaog_star_nor:I = 0x7f080194
+
+.field public static mbridge_nativex_close:I = 0x7f08019a
+
+.field public static mbridge_nativex_cta_land_nor:I = 0x7f08019b
+
+.field public static mbridge_nativex_cta_land_pre:I = 0x7f08019c
+
+.field public static mbridge_nativex_cta_por_nor:I = 0x7f08019d
+
+.field public static mbridge_nativex_cta_por_pre:I = 0x7f08019e
+
+.field public static mbridge_nativex_full_land_close:I = 0x7f08019f
+
+.field public static mbridge_nativex_full_protial_close:I = 0x7f0801a0
+
+.field public static mbridge_nativex_fullview_background:I = 0x7f0801a1
+
+.field public static mbridge_nativex_pause:I = 0x7f0801a2
+
+.field public static mbridge_nativex_play:I = 0x7f0801a3
+
+.field public static mbridge_nativex_play_bg:I = 0x7f0801a4
+
+.field public static mbridge_nativex_play_progress:I = 0x7f0801a5
+
+.field public static mbridge_nativex_sound1:I = 0x7f0801a6
+
+.field public static mbridge_nativex_sound2:I = 0x7f0801a7
+
+.field public static mbridge_nativex_sound3:I = 0x7f0801a8
+
+.field public static mbridge_nativex_sound4:I = 0x7f0801a9
+
+.field public static mbridge_nativex_sound5:I = 0x7f0801aa
+
+.field public static mbridge_nativex_sound6:I = 0x7f0801ab
+
+.field public static mbridge_nativex_sound7:I = 0x7f0801ac
+
+.field public static mbridge_nativex_sound8:I = 0x7f0801ad
+
+.field public static mbridge_nativex_sound_animation:I = 0x7f0801ae
+
+.field public static mbridge_nativex_sound_bg:I = 0x7f0801af
+
+.field public static mbridge_nativex_sound_close:I = 0x7f0801b0
+
+.field public static mbridge_nativex_sound_open:I = 0x7f0801b1
+
+.field public static mbridge_shape_btn:I = 0x7f0801e3
+
+.field public static mbridge_shape_line:I = 0x7f0801e5
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
