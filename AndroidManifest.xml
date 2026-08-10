@@ -83,19 +83,15 @@
         <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.inscode.autoclicker.service.manual.settings.WidgetManualSettingsActivity" android:theme="@style/AppTheme.NoActionBar"/>
         <activity android:configChanges="orientation|screenSize" android:exported="true" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.inscode.autoclicker.ui.main.MainActivity">
             <intent-filter>
-                <action android:name="com.premiumhelper.MAIN_ACTIVITY"/>
+                <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
         <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.inscode.autoclicker.ui.prepare.PrepareActivity" android:screenOrientation="portrait"/>
         <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.inscode.autoclicker.ui.consent.ConsentActivity" android:screenOrientation="portrait"/>
         <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.inscode.autoclicker.ui.main.SettingsActivity"/>
-        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.zipoapps.premiumhelper.ui.splash.PHSplashActivity" android:screenOrientation="portrait" android:theme="@style/SplashScreenTheme">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.DEFAULT"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.zipoapps.premiumhelper.ui.splash.PHSplashActivity" android:screenOrientation="portrait" android:theme="@style/SplashScreenTheme">
         </activity>
         <activity android:configChanges="orientation|screenSize" android:label="" android:name="com.inscode.autoclicker.service.record.settings.WidgetRecordSettingsActivity" android:theme="@style/AppTheme.NoActionBar"/>
         <activity android:name="com.inscode.autoclicker.service.manual.settings.WidgetOneFingerVideoActivity"/>

@@ -7,9 +7,9 @@
     <bool name="campaign_attribution_enabled">false</bool>
     <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
     <bool name="consent_request_enabled">true</bool>
-    <bool name="disable_onboarding_premium_offering">false</bool>
-    <bool name="disable_premium_offering">false</bool>
-    <bool name="disable_relaunch_premium_offering">false</bool>
+    <bool name="disable_onboarding_premium_offering">true</bool>
+    <bool name="disable_premium_offering">true</bool>
+    <bool name="disable_relaunch_premium_offering">true</bool>
     <bool name="enable_contrast_checker">false</bool>
     <bool name="enable_system_alarm_service_default">false</bool>
     <bool name="enable_system_foreground_service_default">true</bool>
